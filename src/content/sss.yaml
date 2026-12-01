@@ -4,7 +4,7 @@ gruplar:
 - ad: Genel
   sorular:
   - soru: Korvia nedir?
-    cevap: Korvia, Türkiye'de geliştirilen bir Veri Kaybını Önleme | DLP ürünüdür. Hassas veriyi uç noktada, ağda, bulutta ve yapay zekâ uygulamalarında tanır, sınıflandırır ve kurum dışına çıkmadan durdurur. Yerinde (on-prem), özel bulut, internetten yalıtılmış ağ veya yönetilen hizmet olarak kurulur.
+    cevap: Korvia, Türkiye'de geliştirilen yeni nesil veri güvenliği platformudur. Hassas veriyi uç noktada, ağda, bulutta ve yapay zekâ uygulamalarında tanır, sınıflandırır ve kurum dışına çıkmadan durdurur. Yerinde (on-prem), özel bulut, internetten yalıtılmış ağ veya yönetilen hizmet olarak kurulur.
   - soru: Korvia yerli bir DLP ürünü mü?
     cevap: Korvia Türkiye'de geliştirilir; satış, kurulum ve destek de Türkiye'dedir ve destek Türkçedir. Yerinde (on-prem) ve özel bulut kurulumda içerik ve kanıt kurumunuzun altyapısında kalır, veri yurt dışına çıkmaz. T.C. kimlik, IBAN ve vergi numarası gibi Türkçe veri tipleri hazır gelir.
   - soru: Korvia hangi kanalları denetler?

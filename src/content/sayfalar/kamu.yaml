@@ -10,7 +10,7 @@ eyebrow: Sektörler · Kamu
 baslik: Vatandaş verisi, sizin altyapınızda.
 ozet: Kamu kurumları kimlik belgeleri, vergi ve sosyal güvenlik kayıtlarıyla çalışır ve çoğu zaman yurt dışında barındırılan servisleri kullanamaz. Korvia kendi altyapınızda, internet bağlantısı olsun olmasın çalışır.
 cta:
-  etiket: Demo isteyin
+  etiket: Demo Talep Edin
   url: /demo/
 bloklar:
 - discriminant: senaryo

@@ -5,12 +5,12 @@ sira: 1
 ikon: kurum
 menuAciklama: Korvia neden var, nasıl düşünür.
 seoBaslik: 'Hakkımızda: Türkiye''de geliştirilen DLP | Korvia'
-seoAciklama: Korvia, Türkiye için geliştirilen yerli Veri Kaybını Önleme (DLP) ürünüdür. Yerinde kurulur, veri yurt dışına çıkmaz, destek Türkiye'de.
+seoAciklama: Korvia, Türkiye'de geliştirilen yeni nesil veri güvenliği platformudur. Yerinde kurulur, veri yurt dışına çıkmaz, destek Türkiye'de.
 eyebrow: Hakkımızda
 baslik: Verinizi, çalışanlarınızı ve itibarınızı koruyun.
-ozet: Korvia, Türkiye için geliştirilen yerli Veri Kaybını Önleme (DLP) ürünüdür. Hassas veriyi uç noktada, ağda, bulutta ve yapay zekâ uygulamalarında tanır, sınıflandırır ve kurum dışına çıkmadan durdurur.
+ozet: Korvia, Türkiye'de geliştirilen yeni nesil veri güvenliği platformudur. Hassas veriyi uç noktada, ağda, bulutta ve yapay zekâ uygulamalarında tanır, sınıflandırır ve kurum dışına çıkmadan durdurur.
 cta:
-  etiket: Demo isteyin
+  etiket: Demo Talep Edin
   url: /demo/
 bloklar:
 - discriminant: not
@@ -79,7 +79,7 @@ bloklar:
       - Korvia
     - hucreler:
       - Tanımlayıcı
-      - Veri Kaybını Önleme | DLP
+      - Next-Generation DLP & AI Security
     - hucreler:
       - Tüzel kişilik
       - '{sirketAdi}'

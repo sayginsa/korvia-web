@@ -10,7 +10,7 @@ eyebrow: Platform · Tespit motoru
 baslik: İçeriğin ne zaman hassas olduğunu bilin.
 ozet: Güvenilir veri koruması bir dosyanın, görselin veya komutun gerçekte ne içerdiğini bilmekle başlar. Korvia Tespit Motoru birebir veri eşleştirme, belge parmak izi, sağlama doğrulaması, sınıflandırıcılar ve OCR'ı birleştirerek yanlış alarmı azaltır.
 cta:
-  etiket: Demo isteyin
+  etiket: Demo Talep Edin
   url: /demo/
 bloklar:
 - discriminant: senaryo
@@ -27,7 +27,7 @@ bloklar:
     eyebrow: ''
     baslik: Tespit kalitesi bağlama bağlıdır.
     govde: |-
-      Hassas veri tespiti bir anahtar kelime araması değildir. Bilginin biçimi, eşleştirme yöntemi ve politika koşulları, bir olayın önemli olup olmadığını birlikte belirler.
+      Bağlam odaklı hassas veri tespiti bir anahtar kelime araması değildir. Bilginin biçimi, eşleştirme yöntemi ve politika koşulları, bir olayın önemli olup olmadığını birlikte belirler.
 
       Korvia güvenlik ekiplerinin birden çok tespit sinyalini, eşiği ve alıcı kuralını tek politikada birleştirmesine izin verir. Aynı motor hem sınıflandırmayı hem gerçek zamanlı DLP uygulamasını besler.
 - discriminant: adimlar

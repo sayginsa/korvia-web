@@ -10,7 +10,7 @@ eyebrow: Platform · Kurulum
 baslik: Varsayılan olarak kurum içinde. Gerisi sizin tercihiniz.
 ozet: Korvia önce kurum içi çalışacak biçimde tasarlandı; çünkü DLP'ye en çok ihtiyaç duyan kurumlar çoğu zaman verisini başkasının bulutuna gönderemez. Yönetilen sürümler aynı kodu çalıştırır.
 cta:
-  etiket: Demo isteyin
+  etiket: Demo Talep Edin
   url: /demo/
 bloklar:
 - discriminant: tablo

@@ -22,6 +22,12 @@ const doldurulmus = await Promise.all(
   }),
 );
 const ok = `<svg class="ok" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>`;
+const mevzuatKimlik = (b: string) => {
+  const k = b.toLocaleLowerCase('tr');
+  if (k.startsWith('bilgi ve iletişim')) return 'big';
+  if (k.startsWith('kişisel sağlık')) return 'saglik-verileri';
+  return k.split(/[\s/]/)[0].replace(/[^a-z0-9]/g, '');
+};
 ---
 {doldurulmus.map((b, i) => {
   const v = b.value;
@@ -182,7 +188,7 @@ const ok = `<svg class="ok" viewBox="0 0 16 16" fill="none" stroke="currentColor
               <p class="muted" style="font-size:15px">Korvia bu gereksinimleri teknik kontrollerle destekler. Hukuki yorum hukuk danışmanınıza aittir.</p>
             </div>
             <ul class="liste">
-              {v.ogeler.map((o: any) => (<li><h3 class="h3">{o.baslik}</h3><p>{o.metin}</p></li>))}
+              {v.ogeler.map((o: any) => (<li id={mevzuatKimlik(o.baslik)} style="scroll-margin-top:96px"><h3 class="h3">{o.baslik}</h3><p>{o.metin}</p></li>))}
             </ul>
           </div>
         </section>

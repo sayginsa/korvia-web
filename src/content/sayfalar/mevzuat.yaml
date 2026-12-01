@@ -10,7 +10,7 @@ eyebrow: Mevzuat
 baslik: Her düzenleme aynı iki soruyu sorar.
 ozet: 'Veri nerede, ona ne oldu? Korvia programınızın teknik tarafını destekler: düzenlemeye tabi verinin envanteri, nereye gidebileceğine dair denetimler ve kanıt.'
 cta:
-  etiket: Demo isteyin
+  etiket: Demo Talep Edin
   url: /demo/
 bloklar:
 - discriminant: mevzuat

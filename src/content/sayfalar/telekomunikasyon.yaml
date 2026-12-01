@@ -1,0 +1,60 @@
+kimlik: Telekomünikasyon
+yol: sektorler/telekomunikasyon
+bolum: sektorler
+sira: 9
+ikon: ag
+menuAciklama: Operatörler ve hizmet sağlayıcılar; abone verisi ve şebeke bilgisi.
+seoBaslik: Telekomünikasyon için yeni nesil veri güvenliği | Korvia
+seoAciklama: 'Korvia, telekomünikasyon kuruluşlarının abone verisini, şebeke bilgisini ve iş verisini uç noktada, ağda, e-postada, bulutta ve yapay zekâ uygulamalarında korur.'
+eyebrow: Sektörler · Telekomünikasyon
+baslik: Abone verisi ve şebeke bilgisi, kurumun kontrolünde.
+ozet: Telekomünikasyon kuruluşları milyonlarca abonenin kişisel verisini ve kritik şebeke bilgisini aynı anda yönetir. Korvia bu verinin hareketlerini tek platformdan görünür ve kontrol edilebilir kılar.
+cta:
+  etiket: Demo Talep Edin
+  url: /demo/
+bloklar:
+- discriminant: senaryo
+  value:
+    baslik: Abone listesi bir yapay zekâ aracına yapıştırılıyor.
+    veri: Abone listesi (T.C. Kimlik No, telefon numarası)
+    kullanici: Müşteri hizmetleri uzmanı
+    hedef: Üretken yapay zekâ servisi · kişisel hesap
+    politika: 'Abone verisi: onaysız yapay zekâ yok'
+    karar: engelle
+    kararNotu: hassas alanlar tanındı, içerik gönderilmedi
+- discriminant: metin
+  value:
+    eyebrow: ''
+    baslik: Abone verisini ve şebeke bilgisini birlikte koruyun.
+    govde: |-
+      Telekomünikasyon kuruluşlarında abone kayıtları, fatura bilgileri, şebeke topolojileri ve altyapı planları çağrı merkezlerinden saha ekiplerine kadar çok sayıda kullanıcının elinden geçer. Verinin hangi kanaldan çıkabileceği de bir o kadar fazladır.
+
+      Korvia uç noktada, ağda, e-postada, bulutta ve yapay zekâ uygulamalarında aynı politikayı uygular. Kurum içi kurulum ve izole ağ desteğiyle veri egemenliği gereksinimlerine cevap verir.
+- discriminant: kartlar
+  value:
+    eyebrow: ''
+    baslik: Korvia'nın hangi parçaları bunu yapar?
+    aciklama: ''
+    ogeler:
+    - ikon: etiket
+      baslik: Veri Sınıflandırma
+      metin: Abone kayıtları, fatura bilgileri ve şebeke belgeleri hassas olarak etiketlenir.
+    - ikon: ekran
+      baslik: Uç Nokta DLP
+      metin: USB, yazdırma, pano ve tarayıcı yüklemeleri politikaya göre denetlenir.
+    - ikon: yapayZeka
+      baslik: Yapay Zekâ Güvenliği
+      metin: Yapay zekâ komutlarına aktarılan hassas veri gönderilmeden önce kontrol edilir.
+- discriminant: mevzuat
+  value:
+    baslik: Hangi mevzuata dokunur?
+    ogeler:
+    - ikon: ''
+      baslik: KVKK
+      metin: '6698 sayılı Kanun: veri güvenliğine ilişkin yükümlülükler (md. 12), veri envanteri ve ihlal bildirimi.'
+    - ikon: ''
+      baslik: Bilgi ve İletişim Güvenliği Rehberi
+      metin: 'Cumhurbaşkanlığı rehberi: kritik verinin sınıflandırılması, korunması ve kayıt yönetimi.'
+    - ikon: ''
+      baslik: ISO/IEC 27001
+      metin: Sınıflandırma, etiketleme ve bilgi aktarımı kontrolleri.

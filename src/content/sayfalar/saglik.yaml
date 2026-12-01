@@ -10,7 +10,7 @@ eyebrow: Sektörler · Sağlık
 baslik: Hasta kayıtları gün boyu hareket eder. Kaybolmaları işin parçası değildir.
 ozet: Klinik personel kayıtları e-postayla gönderir, yazdırır ve ekranların fotoğrafını çeker. Korvia servisi durdurmadan politika uygular; bir kaydın taşınması gerektiğinde gerekçe ister.
 cta:
-  etiket: Demo isteyin
+  etiket: Demo Talep Edin
   url: /demo/
 bloklar:
 - discriminant: senaryo

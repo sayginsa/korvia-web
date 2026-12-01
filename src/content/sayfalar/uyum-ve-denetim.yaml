@@ -10,7 +10,7 @@ eyebrow: Çözümler · Uyum ve denetim
 baslik: Veri koruma kararlarını açıklamayı kolaylaştırın.
 ozet: Güvenlik ve uyum ekipleri hassas bilginin nasıl tanındığını, korunduğunu ve olaylarda nasıl ele alındığını göstermek zorundadır. Korvia güncel kişisel veri envanteri, tutarlı politika uygulaması ve kriptografik olarak imzalanmış olay kayıtlarıyla KVKK, BDDK, SPK, PCI DSS ve ISO 27001 denetimlerine hazırlığı kolaylaştırır.
 cta:
-  etiket: Demo isteyin
+  etiket: Demo Talep Edin
   url: /demo/
 bloklar:
 - discriminant: senaryo
@@ -35,7 +35,7 @@ bloklar:
     ogeler:
     - ikon: ''
       baslik: Politikalar
-      metin: Sınıflandırma ve DLP kurallarını düzenleyici kontrollerle doğrudan eşleyin.
+      metin: Sınıflandırma ve merkezi veri güvenliği politikalarını düzenleyici kontrollerle doğrudan eşleyin.
     - ikon: ''
       baslik: Olaylar
       metin: Neyin eşleştiğini, hangi kuralın tetiklendiğini ve hangi eylemin uygulandığını gösteren imzalı, değiştirilemez kayıtlar üretin.

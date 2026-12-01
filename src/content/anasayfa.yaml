@@ -1,13 +1,13 @@
-seoBaslik: Korvia | Veri Kaybını Önleme (DLP) · Türkiye'de geliştirildi
-seoAciklama: 'Korvia, Türkiye için geliştirilen yerli Veri Kaybını Önleme (DLP) ürünüdür. Hassas veriyi uç noktada, ağda, bulutta ve yapay zekâda tanır ve kurumda tutar.'
-eyebrow: Veri Kaybı & Yapay Zekâ Güvenliği
-baslik: Hassas veri, kurumdan çıkmadan durur.
-ozet: Yerli geliştirme, yerinde kurulum. Uç nokta, ağ, bulut ve yapay zekâ uygulamaları tek politikada. Korvia hassas veriyi tanır, sınıflandırır ve kurum dışına çıkmadan durdurur.
+seoBaslik: 'Korvia | Next-Generation DLP & AI Security · Yeni Nesil DLP'
+seoAciklama: 'Korvia, Türkiye''de geliştirilen yeni nesil veri güvenliği platformudur. Verilerinizi keşfedin, sınıflandırın ve koruyun; uç noktadan buluta, e-postadan üretken yapay zekâya tüm veri hareketlerini tek platformdan yönetin.'
+eyebrow: Next-Generation DLP & AI Security
+baslik: Yeni Nesil DLP. Yapay Zekâ Çağına Hazır Veri Güvenliği.
+ozet: Verilerinizi keşfedin, sınıflandırın ve koruyun. Uç noktalardan bulut ortamlarına, e-postadan üretken yapay zekâ uygulamalarına kadar tüm veri hareketlerini tek platformdan yönetin.
 birincilCta:
-  etiket: Demo isteyin
+  etiket: Demo Talep Edin
   url: /demo/
 ikincilCta:
-  etiket: Ürünü inceleyin
+  etiket: Platformu Keşfedin
   url: /platform/
 olay:
   kategori: Müşteri verisi / Yapay zekâ paylaşımı
@@ -17,7 +17,7 @@ olay:
   hedef: Üretken yapay zekâ servisi · kişisel hesap
   karar: engelle
   kullaniciMesaji: Bu içerik gönderilmedi. Dosyada müşteri kimlik ve hesap bilgisi var. Kurumsal yapay zekâ hesabınızı kullanabilirsiniz.
-kanalBaslik: Kullanıcı ne gönderdi, kurumdan ne çıktı?
+kanalBaslik: Tek politika, her kanal.
 kanalAciklama: Aynı politika dört farklı kanalda. Hassas değerler maskelenir; işin geri kalanı devam eder.
 kanallar:
 - ad: Yapay zekâ
@@ -64,8 +64,8 @@ kanallar:
     kisiler.txt · +90 532 555 01 **
     3Ç-sunum.pptx
     fiyat-listesi · 5555 **** **** 4444
-ilkeBaslik: Güvenlik kararı verinin bağlamıyla başlar.
-ilkeAciklama: Bir dosyanın adı, içindekinin hassas olup olmadığını nadiren söyler. Doğru koruma için içeriği, kullanıcının eylemini, hedefi ve geçerli politikayı birlikte bilmek gerekir.
+ilkeBaslik: Akıllı Veri Keşfi ve Bağlam Odaklı Tespit
+ilkeAciklama: Veriyi yalnızca içeriğine göre değil, kullanım bağlamına göre değerlendirin. Doğru koruma için içeriği, kullanıcının eylemini, hedefi ve geçerli politikayı birlikte bilmek gerekir.
 ilkeler:
 - ikon: ''
   baslik: Bilgiyi tanıyın
@@ -121,3 +121,90 @@ dagitimSecenekleri:
   baslik: Yönetilen hizmet
   metin: Platformu biz veya iş ortağınız işletir; ajanlar sizde kalır.
 pocNot: Kanıt bir sunum değil, kendi verinizle yapılan bir testtir.
+nedenBaslik: Neden Yeni Nesil DLP?
+nedenAciklama: Güvenlik yaklaşımları dönüşüyor. Geleneksel DLP veri sızıntısını engellemeye odaklanırken, yeni nesil yaklaşım veriyi keşfeder, sınıflandırır ve bağlamıyla korur.
+karsilastirma:
+- geleneksel: İçerik ve kural odaklı tespit
+  yeni: İçerik ve bağlam odaklı tespit
+- geleneksel: Geleneksel veri çıkış kanalları
+  yeni: AI dahil bütünleşik kanallar
+- geleneksel: Statik politikalar
+  yeni: Bağlama duyarlı politikalar
+- geleneksel: Veri sızıntısını engelleme
+  yeni: Proaktif veri güvenliği
+- geleneksel: Parçalı yönetim
+  yeni: Merkezi güvenlik yönetimi
+- geleneksel: Geleneksel uygulama güvenliği
+  yeni: Üretken yapay zekâ güvenliği
+- geleneksel: Veri kaybını önleme
+  yeni: Keşfetme, sınıflandırma ve koruma
+platformBaslik: Tek Platform, Bütünleşik Veri Güvenliği.
+platformAciklama: Endpoint, Network, E-posta, Cloud ve AI kanallarındaki veri güvenliğini tek platformdan, merkezi olarak yönetin.
+platformKanallar:
+- Endpoint
+- Network
+- E-posta
+- Cloud
+- GenAI
+- Web
+platformMerkez: Next-Generation DLP & AI Security
+platformYetkinlikler:
+- Data Discovery
+- Classification
+- Context Detection
+- Policy Enforcement
+platformFaydalar:
+- Görünürlük
+- Kontrol
+- Koruma
+yetkinlikler:
+- ikon: katman
+  baslik: Next-Generation DLP · Yeni Nesil DLP
+  metin: Veriyi yalnızca içeriğine göre değil, kullanım bağlamına göre değerlendirin. Hassas verilerin yetkisiz paylaşımını önleyin.
+- ikon: yapayZeka
+  baslik: AI Security · Yapay Zekâ Güvenliği
+  metin: Üretken yapay zekâ uygulamalarının oluşturduğu yeni veri güvenliği risklerini kontrol altına alın.
+- ikon: tara
+  baslik: Intelligent Data Discovery · Akıllı Veri Keşfi
+  metin: Hassas verileri keşfedin, sınıflandırın ve görünür hâle getirin.
+- ikon: akis
+  baslik: Unified Data Protection · Bütünleşik Veri Koruma
+  metin: Endpoint, Network, E-posta, Cloud ve AI kanallarındaki veri güvenliğini merkezi olarak yönetin.
+- ikon: sunucu
+  baslik: Data Sovereignty · Veri Egemenliği
+  metin: Kurum içi ve izole ağ seçenekleriyle veri egemenliğinizi destekleyin.
+yzBaslik: Yapay Zekâyı Engellemeyin. Güvenli Hâle Getirin.
+yzMetin: Üretken yapay zekâ, kurumların çalışma biçimini değiştirirken yeni veri güvenliği risklerini de beraberinde getiriyor. Korvia, yapay zekâ uygulamalarına aktarılan hassas verilerin görünürlüğünü ve kontrolünü sağlayarak kurumların yapay zekâ teknolojilerini güvenli bir şekilde kullanmalarını destekler.
+yzMaddeler:
+- Shadow AI görünürlüğü
+- Hassas veri paylaşımının kontrolü
+- Yapay zekâ istemlerinin (prompt) denetlenmesi
+- Kurumsal bilgi ve kaynak kodlarının korunması
+- AI Firewall
+- Yapay zekâ kullanım politikalarının yönetimi
+yzKapanis: İnovasyonu kısıtlamadan kurumsal verilerinizi koruyun.
+sektorBaslik: Sektörel Çözümler
+sektorAciklama: Her sektörün verisi, riski ve mevzuatı farklıdır. Korvia aynı platformu sektörünüzün ihtiyaçlarına göre uygular.
+egemenlikBaslik: Yerli Teknoloji. Küresel Vizyon. Veri Egemenliği.
+egemenlikMetin: Türkiye'de geliştirilen Korvia, kurumların kritik verileri üzerindeki kontrolünü güçlendirmek üzere tasarlanmış yeni nesil veri güvenliği platformudur. Kurum içi kurulum ve izole ağ desteğiyle veri egemenliği gereksinimlerine cevap verirken, değişen siber güvenlik ve regülasyon ihtiyaçlarının karşılanmasını destekler.
+egemenlikSlogan: Veriniz sizin. Kontrol sizin.
+nedenKorviaBaslik: Neden Korvia?
+nedenKorvia:
+- ikon: kurum
+  baslik: Türkiye'de geliştirildi
+  metin: Türkiye'de geliştirilen yeni nesil veri güvenliği teknolojisi; destek Türkiye'de.
+- ikon: cevrimdisi
+  baslik: Kurum içi ve izole ağ
+  metin: Tüm bileşenler ağınızda çalışır. İnternetten yalıtılmış ağlarda da tam işlev, imzalı çevrim dışı güncellemeler.
+- ikon: liste
+  baslik: Yerel veri tipleri hazır
+  metin: T.C. Kimlik No, IBAN ve VKN gibi Türkiye'ye özgü tanımlayıcılar kurulumla birlikte gelir.
+- ikon: akis
+  baslik: Tek politika, tüm kanallar
+  metin: Uç nokta, ağ, e-posta, bulut, yapay zekâ uygulamaları ve kod asistanları aynı politikayla korunur.
+- ikon: kanit
+  baslik: İmzalı kanıt
+  metin: Politika olayları imzalı kayıtlarla saklanır; denetçinin güvenebileceği kanıt tek ekranda.
+- ikon: liste
+  baslik: Kendi verinizle PoC
+  metin: Kanıt bir sunum değil, kendi verinizle yapılan bir testtir.

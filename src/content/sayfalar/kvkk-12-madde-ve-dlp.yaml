@@ -10,7 +10,7 @@ eyebrow: Mevzuat · KVKK
 baslik: KVKK 12. madde ve DLP
 ozet: Korvia, KVKK 12. maddedeki veri güvenliği yükümlülüklerinin teknik tarafını destekler; kişisel veriyi bulur, nereye gidebileceğini denetler ve her olay için imzalı kanıt saklar.
 cta:
-  etiket: Demo isteyin
+  etiket: Demo Talep Edin
   url: /demo/
 bloklar:
 - discriminant: metin

@@ -1,0 +1,73 @@
+kimlik: Teknoloji Vizyonumuz
+yol: teknoloji-vizyonumuz
+bolum: kurumsal
+sira: 2
+ikon: rota
+menuAciklama: Geleneksel DLP'nin ötesinde; yeni nesil veri güvenliği yaklaşımımız.
+seoBaslik: Teknoloji vizyonumuz | Korvia Next-Generation DLP & AI Security
+seoAciklama: 'Korvia, Türkiye''de geliştirilen yeni nesil veri güvenliği platformudur: bağlam odaklı tespit, yapay zekâ güvenliği, akıllı veri keşfi, bütünleşik veri koruma ve veri egemenliği.'
+eyebrow: Teknoloji vizyonumuz
+baslik: Geleneksel DLP'nin Ötesinde.
+ozet: Korvia, klasik bir DLP alternatifi olarak değil; bütünleşik koruma, yapay zekâ güvenliği ve veri egemenliği üzerine kurulu yeni nesil bir veri güvenliği platformu olarak tasarlandı.
+cta:
+  etiket: Demo Talep Edin
+  url: /demo/
+bloklar:
+- discriminant: tablo
+  value:
+    baslik: Neden Yeni Nesil DLP?
+    aciklama: Güvenlik yaklaşımları dönüşüyor. Korvia bu dönüşümün yeni nesil tarafında yer alır.
+    sutunlar:
+    - Geleneksel yaklaşım
+    - Yeni nesil yaklaşım
+    satirlar:
+    - hucreler:
+      - İçerik ve kural odaklı tespit
+      - İçerik ve bağlam odaklı tespit
+    - hucreler:
+      - Geleneksel veri çıkış kanalları
+      - AI dahil bütünleşik kanallar
+    - hucreler:
+      - Statik politikalar
+      - Bağlama duyarlı politikalar
+    - hucreler:
+      - Veri sızıntısını engelleme
+      - Proaktif veri güvenliği
+    - hucreler:
+      - Parçalı yönetim
+      - Merkezi güvenlik yönetimi
+    - hucreler:
+      - Geleneksel uygulama güvenliği
+      - Üretken yapay zekâ güvenliği
+    - hucreler:
+      - Veri kaybını önleme
+      - Keşfetme, sınıflandırma ve koruma
+- discriminant: kartlar
+  value:
+    eyebrow: Teknolojik yetkinlikler
+    baslik: Tek platform, beş yetkinlik.
+    aciklama: ''
+    ogeler:
+    - ikon: katman
+      baslik: Next-Generation DLP · Yeni Nesil DLP
+      metin: Veriyi yalnızca içeriğine göre değil, kullanım bağlamına göre değerlendirin. Hassas verilerin yetkisiz paylaşımını önleyin.
+    - ikon: yapayZeka
+      baslik: AI Security · Yapay Zekâ Güvenliği
+      metin: Üretken yapay zekâ uygulamalarının oluşturduğu yeni veri güvenliği risklerini kontrol altına alın.
+    - ikon: tara
+      baslik: Intelligent Data Discovery · Akıllı Veri Keşfi
+      metin: Hassas verileri keşfedin, sınıflandırın ve görünür hâle getirin.
+    - ikon: akis
+      baslik: Unified Data Protection · Bütünleşik Veri Koruma
+      metin: Endpoint, Network, E-posta, Cloud ve AI kanallarındaki veri güvenliğini merkezi olarak yönetin.
+    - ikon: sunucu
+      baslik: Data Sovereignty · Veri Egemenliği
+      metin: Kurum içi ve izole ağ seçenekleriyle veri egemenliğinizi destekleyin.
+- discriminant: metin
+  value:
+    eyebrow: Veri egemenliği
+    baslik: Yerli Teknoloji. Küresel Vizyon. Veri Egemenliği.
+    govde: |-
+      Türkiye'de geliştirilen Korvia, kurumların kritik verileri üzerindeki kontrolünü güçlendirmek üzere tasarlanmış yeni nesil veri güvenliği platformudur. Kurum içi kurulum ve izole ağ desteğiyle veri egemenliği gereksinimlerine cevap verirken, değişen siber güvenlik ve regülasyon ihtiyaçlarının karşılanmasını destekler.
+
+      Veriniz sizin. Kontrol sizin.
