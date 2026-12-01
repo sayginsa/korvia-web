@@ -17,7 +17,7 @@ const KANAL_IKON: Record<string, string> = { Endpoint: 'ekran', Network: 'ag', '
   <section class="hero">
     <div class="wrap hero__ic">
       <div class="hero__metin">
-        <p class="eyebrow">{s.eyebrow}</p>
+        <p class="eyebrow" lang={/[çğıöşüÇĞİÖŞÜâ]/.test(s.eyebrow) ? undefined : 'en'}>{s.eyebrow}</p>
         <h1 class="display hero__baslik">{(() => { const i = s.baslik.indexOf('. '); return i > 0 ? <><span class="hero__baslik-vurgu">{s.baslik.slice(0, i + 1)}</span> {s.baslik.slice(i + 2)}</> : s.baslik; })()}</h1>
         <p class="lead">{s.ozet}</p>
         <div class="sayfa-basi__eylem">
@@ -26,9 +26,9 @@ const KANAL_IKON: Record<string, string> = { Endpoint: 'ekran', Network: 'ag', '
           <a class="btn btn--ters" href={s.birincilCta.url}>{s.birincilCta.etiket}</a>
         </div>
         <ul class="hero__olgular">
-          <li><Ikon ad="kurum" boyut={18} />Türkiye'de geliştirildi</li>
-          <li><Ikon ad="sunucu" boyut={18} />Yerinde (on-prem) kurulum</li>
-          <li><Ikon ad="liste" boyut={18} />TCKN, IBAN, VKN hazır gelir</li>
+          {s.heroMesajlar.map((m, i) => (
+            <li><Ikon ad={['katman', 'yapayZeka', 'kurum'][i] || 'katman'} boyut={18} />{m}</li>
+          ))}
         </ul>
       </div>
       <div class="hero__gorsel hazir">
@@ -97,7 +97,7 @@ const KANAL_IKON: Record<string, string> = { Endpoint: 'ekran', Network: 'ag', '
         <div class="sema__ok" aria-hidden="true"></div>
         <div class="sema__merkez">
           <img src="/logo/korvia-beyaz.svg" alt="Korvia" width="150" height="45" />
-          <span class="mono">{s.platformMerkez}</span>
+          <span class="mono" lang="en">{s.platformMerkez}</span>
         </div>
         <div class="sema__ok" aria-hidden="true"></div>
         <div class="sema__alt">
@@ -307,8 +307,9 @@ const KANAL_IKON: Record<string, string> = { Endpoint: 'ekran', Network: 'ag', '
   .hero__metin .lead { max-width: 54ch; color: var(--l-200); }
   .hero__beyaz { background: #fff; color: var(--ink); }
   .hero__beyaz:hover { background: var(--l-50); }
-  .hero__olgular { list-style: none; margin: 8px 0 0; padding: 20px 0 0; border-top: 1px solid var(--l-600); display: flex; flex-wrap: wrap; gap: 10px 28px; color: var(--l-100); font-size: 14px; font-weight: 500; }
-  .hero__olgular li { display: flex; align-items: center; gap: 8px; }
+  .hero__olgular { list-style: none; margin: 8px 0 0; padding: 20px 0 0; border-top: 1px solid var(--l-600); display: flex; flex-wrap: wrap; gap: 10px 28px; color: var(--l-100); font-size: 15px; line-height: 22px; font-weight: 500; flex-direction: column; }
+  .hero__olgular li { display: flex; align-items: flex-start; gap: 10px; }
+  .hero__olgular li :global(.ikon) { flex: none; margin-top: 2px; color: var(--brand-light); }
   .hero__olgular :global(.ikon) { color: var(--brand-light); }
 
   /* Bloklar 8 px boşlukla yaslanır, üst üste binmez */

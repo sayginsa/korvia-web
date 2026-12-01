@@ -20,7 +20,7 @@ export const GET: APIRoute = async ({ site }) => {
 
 > Korvia – ${a.aciklamaSatiri}. ${a.footerMetni}
 
-- Türkiye'de geliştirilir; satış, kurulum ve destek Türkiye'dedir. Destek Türkçedir.
+- Türkiye'nin veri egemenliği, yerli teknoloji ve regülasyon ihtiyaçlarına cevap verir; satış, kurulum ve destek Türkiye'dedir. Destek Türkçedir.
 - Kurulum: yerinde (on-prem), özel bulut, internetten yalıtılmış ağ veya yönetilen hizmet. Yerinde ve özel bulut kurulumda içerik ve kanıt kurumun altyapısında kalır.
 - T.C. kimlik, IBAN ve vergi numarası gibi Türkçe veri tipleri hazır gelir.
 - Web: ${url('/')} · İletişim: ${a.satisEposta}

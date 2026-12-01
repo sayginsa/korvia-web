@@ -4,11 +4,11 @@ bolum: kurumsal
 sira: 1
 ikon: kurum
 menuAciklama: Korvia neden var, nasıl düşünür.
-seoBaslik: 'Hakkımızda: Türkiye''de geliştirilen DLP | Korvia'
-seoAciklama: Korvia, Türkiye'de geliştirilen yeni nesil veri güvenliği platformudur. Yerinde kurulur, veri yurt dışına çıkmaz, destek Türkiye'de.
+seoBaslik: 'Hakkımızda | Korvia Next-Generation DLP & AI Security'
+seoAciklama: Korvia, geleneksel DLP'nin ötesine geçen yeni nesil bir veri güvenliği platformudur. Kurumsal verileri hem geleneksel kanallarda hem de üretken yapay zekâ uygulamalarında korur; Türkiye'nin veri egemenliği, yerli teknoloji ve regülasyon ihtiyaçlarına cevap verir.
 eyebrow: Hakkımızda
 baslik: Verinizi, çalışanlarınızı ve itibarınızı koruyun.
-ozet: Korvia, Türkiye'de geliştirilen yeni nesil veri güvenliği platformudur. Hassas veriyi uç noktada, ağda, bulutta ve yapay zekâ uygulamalarında tanır, sınıflandırır ve kurum dışına çıkmadan durdurur.
+ozet: Korvia, geleneksel DLP'nin ötesine geçen yeni nesil bir veri güvenliği platformudur. Hassas veriyi uç noktada, ağda, bulutta ve yapay zekâ uygulamalarında tanır, sınıflandırır ve kurum dışına çıkmadan durdurur.
 cta:
   etiket: Demo Talep Edin
   url: /demo/
@@ -61,9 +61,9 @@ bloklar:
 - discriminant: metin
   value:
     eyebrow: ''
-    baslik: Kim geliştiriyor?
+    baslik: Veri egemenliği ve yerli teknoloji
     govde: |-
-      Korvia Türkiye'de geliştirilir ve yerinde (on-prem) kurulur; veri yurt dışına çıkmaz. T.C. kimlik, IBAN ve vergi numarası gibi Türkçe veri tipleri hazır gelir. Satış, kurulum ve destek Türkiye'dedir.
+      Korvia, Türkiye'nin veri egemenliği, yerli teknoloji ve regülasyon ihtiyaçlarına cevap verir. Yerinde (on-prem) kurulur; veri yurt dışına çıkmaz. T.C. kimlik, IBAN ve vergi numarası gibi Türkçe veri tipleri hazır gelir. Satış, kurulum ve destek Türkiye'dedir.
 
       Ürünü, yirmi yılı aşkın süredir kurumlarda veri güvenliği projeleri yürüten bir ekip geliştiriyor. Hantal ajanlardan, yapay zekâ etrafındaki kör noktalardan ve bağlamı olmayan alarmlardan yorulan güvenlik ekipleri için tek hafif ajan, varsayılan olarak yerinde kurulum ve sınıflandırma etiketlerini gerçekten uygulayan politikalar sunar.
 - discriminant: tablo

@@ -269,6 +269,7 @@ export default config({
         seoAciklama: fields.text({ label: 'SEO açıklaması', multiline: true }),
         eyebrow: fields.text({ label: 'Üst etiket' }),
         baslik: fields.text({ label: 'Ana başlık' }),
+        heroMesajlar: fields.array(fields.text({ label: 'Mesaj' }), { label: 'Üst bölüm ana mesajları (ilk 10 saniye)', itemLabel: (p) => p.value }),
         ozet: fields.text({ label: 'Özet', multiline: true }),
         birincilCta: link('Birincil buton'),
         ikincilCta: link('İkincil buton'),

@@ -1,7 +1,11 @@
 seoBaslik: 'Korvia | Next-Generation DLP & AI Security · Yeni Nesil DLP'
-seoAciklama: 'Korvia, Türkiye''de geliştirilen yeni nesil veri güvenliği platformudur. Verilerinizi keşfedin, sınıflandırın ve koruyun; uç noktadan buluta, e-postadan üretken yapay zekâya tüm veri hareketlerini tek platformdan yönetin.'
+seoAciklama: 'Korvia, geleneksel DLP''nin ötesine geçen yeni nesil bir veri güvenliği platformudur. Kurumsal verileri hem geleneksel kanallarda hem de üretken yapay zekâ uygulamalarında korur; Türkiye''nin veri egemenliği, yerli teknoloji ve regülasyon ihtiyaçlarına cevap verir.'
 eyebrow: Next-Generation DLP & AI Security
 baslik: Yeni Nesil DLP. Yapay Zekâ Çağına Hazır Veri Güvenliği.
+heroMesajlar:
+- Korvia, geleneksel DLP'nin ötesine geçen yeni nesil bir veri güvenliği platformudur.
+- Kurumsal verileri hem geleneksel kanallarda hem de üretken yapay zekâ uygulamalarında korur.
+- Türkiye'nin veri egemenliği, yerli teknoloji ve regülasyon ihtiyaçlarına cevap verir.
 ozet: Verilerinizi keşfedin, sınıflandırın ve koruyun. Uç noktalardan bulut ortamlarına, e-postadan üretken yapay zekâ uygulamalarına kadar tüm veri hareketlerini tek platformdan yönetin.
 birincilCta:
   etiket: Demo Talep Edin
@@ -186,13 +190,13 @@ yzKapanis: İnovasyonu kısıtlamadan kurumsal verilerinizi koruyun.
 sektorBaslik: Sektörel Çözümler
 sektorAciklama: Her sektörün verisi, riski ve mevzuatı farklıdır. Korvia aynı platformu sektörünüzün ihtiyaçlarına göre uygular.
 egemenlikBaslik: Yerli Teknoloji. Küresel Vizyon. Veri Egemenliği.
-egemenlikMetin: Türkiye'de geliştirilen Korvia, kurumların kritik verileri üzerindeki kontrolünü güçlendirmek üzere tasarlanmış yeni nesil veri güvenliği platformudur. Kurum içi kurulum ve izole ağ desteğiyle veri egemenliği gereksinimlerine cevap verirken, değişen siber güvenlik ve regülasyon ihtiyaçlarının karşılanmasını destekler.
+egemenlikMetin: Korvia, kurumların kritik verileri üzerindeki kontrolünü güçlendirmek üzere tasarlanmış yeni nesil veri güvenliği platformudur. Kurum içi kurulum ve izole ağ desteğiyle veri egemenliği gereksinimlerine cevap verirken, değişen siber güvenlik ve regülasyon ihtiyaçlarının karşılanmasını destekler.
 egemenlikSlogan: Veriniz sizin. Kontrol sizin.
 nedenKorviaBaslik: Neden Korvia?
 nedenKorvia:
 - ikon: kurum
-  baslik: Türkiye'de geliştirildi
-  metin: Türkiye'de geliştirilen yeni nesil veri güvenliği teknolojisi; destek Türkiye'de.
+  baslik: Veri egemenliği ve regülasyon
+  metin: Türkiye'nin veri egemenliği, yerli teknoloji ve regülasyon ihtiyaçlarına cevap verir; satış, kurulum ve destek Türkiye'de.
 - ikon: cevrimdisi
   baslik: Kurum içi ve izole ağ
   metin: Tüm bileşenler ağınızda çalışır. İnternetten yalıtılmış ağlarda da tam işlev, imzalı çevrim dışı güncellemeler.

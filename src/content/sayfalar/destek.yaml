@@ -133,7 +133,7 @@ bloklar:
     baslik: Destek ve kurulum hakkında sorular
     ogeler:
     - soru: Korvia Türkçe destek veriyor mu?
-      cevap: Evet. Korvia Türkiye'de geliştirilir; satış, kurulum ve destek Türkiye'dedir ve destek Türkçedir. Yönetim konsolu Türkçe ve İngilizce kullanılabilir.
+      cevap: Evet. Satış, kurulum ve destek Türkiye'dedir ve destek Türkçedir. Yönetim konsolu Türkçe ve İngilizce kullanılabilir.
     - soru: Destek saatleri ve yanıt süreleri nedir?
       cevap: Çalışma saatleri ve yanıt hedefleri destek sözleşmenizde belirlenir. Talepler önem derecesine göre önceliklendirilir; Önem 1 taleplerde çözülene kadar düzenli durum güncellemesi verilir.
     - soru: Korvia yerinde (on-prem) kurulabilir mi?
