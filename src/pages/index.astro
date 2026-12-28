@@ -5,6 +5,11 @@ import Ikon from '../components/Ikon.astro';
 import { reader, menu } from '../lib/icerik';
 
 const s = (await reader.singletons.anasayfa.read())!;
+// Ana sayfadaki kısa SSS: metinler SSS sayfasındaki cevaplardan alınır; FAQPage verisi yalnızca bunlardan üretilir.
+const sssTum = (await reader.singletons.sss.read())!;
+const SSS_SORULARI = ['Korvia yerli bir DLP ürünü mü?', 'Verimiz yurt dışına çıkar mı?', 'Korvia KVKK 12. madde teknik tedbirlerine nasıl katkı sağlar?', 'Korvia hangi kanalları denetler?'];
+const tumSorular = sssTum.gruplar.flatMap((g) => g.sorular);
+const sss = SSS_SORULARI.map((q) => tumSorular.find((x) => x.soru === q)).filter((x): x is { soru: string; cevap: string } => !!x);
 const ok = `<svg class="ok" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>`;
 const [siniflandirma, , yz] = s.moduller;
 const bolumler = await menu();
@@ -12,7 +17,7 @@ const sektorler = bolumler.find((b) => b.anahtar === 'sektorler')!.gruplar[0].og
 const uyumlar = bolumler.find((b) => b.anahtar === 'uyumluluk')!.gruplar[0].ogeler;
 const KANAL_IKON: Record<string, string> = { Endpoint: 'ekran', Network: 'ag', 'E-posta': 'eposta', Cloud: 'bulut', GenAI: 'yapayZeka', Web: 'web' };
 ---
-<Temel baslik={s.seoBaslik} aciklama={s.seoAciklama}>
+<Temel baslik={s.seoBaslik} aciklama={s.seoAciklama} sss={sss}>
   <!-- 01 · Üst bölüm -->
   <section class="hero">
     <div class="wrap hero__ic">
@@ -272,6 +277,18 @@ const KANAL_IKON: Record<string, string> = { Endpoint: 'ekran', Network: 'ag', '
         <strong>{s.pocNot}</strong>
         <a class="metin-link" href="/kaynaklar/poc-rehberi/">PoC planlayın<Fragment set:html={ok} /></a>
       </p>
+    </div>
+  </section>
+  <!-- 09 · Sık sorulan sorular -->
+  <section class="bolum" aria-labelledby="sss-baslik">
+    <div class="wrap iki-sutun">
+      <div class="bolum-baslik" style="margin:0">
+        <h2 id="sss-baslik" class="h2">Sık sorulan sorular</h2>
+        <a class="metin-link" href="/sss/">Tüm sorular<Fragment set:html={ok} /></a>
+      </div>
+      <div class="sss">
+        {sss.map((q) => (<details><summary>{q.soru}</summary><div><p>{q.cevap}</p></div></details>))}
+      </div>
     </div>
   </section>
 </Temel>
